@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Typing test</title>
+<meta name="description" content="A minimal typing speed test.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="col">
+  <section id="test">
+    <div class="count" id="count"></div>
+    <p class="text" id="text" aria-label="Words to type"></p>
+    <input class="field" id="inp" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type the dark word">
+  </section>
+
+  <section class="results" id="results" aria-live="polite">
+    <div class="big"><span id="rWpm">0</span> wpm</div>
+    <p class="sub" id="rAcc"></p>
+    <button class="again" id="again">Again</button>
+  </section>
+
+  <div class="modes" id="modes" role="group" aria-label="Test length">
+    <div>
+      <button data-i="0" aria-pressed="false">15s</button>
+      <button data-i="1" aria-pressed="true">30s</button>
+      <button data-i="2" aria-pressed="false">60s</button>
+      <button data-i="3" aria-pressed="false">2m</button>
+    </div>
+    <div>
+      <button data-i="4" aria-pressed="false">10 words</button>
+      <button data-i="5" aria-pressed="false">25 words</button>
+      <button data-i="6" aria-pressed="false">50 words</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
