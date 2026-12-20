@@ -1,0 +1,40 @@
+/* style.css */
+
+/* the scientific buttons start hidden */
+#sci {
+  display: none;
+padding-left: 700px;
+}
+#scientific{
+    margin-left:90px;
+}
+h1{
+    margin-left: 800px;
+}
+#basic-link{
+    margin-left: 845px;
+}
+
+/* the tables that hold the buttons */
+
+#basic {
+  border: 1px outset gray;
+  border-spacing: 2px;
+  margin-left: 800px;
+}
+
+table td {
+  border: 1px inset gray;
+  padding: 8px;
+}
+
+
+#display{
+border: 1px outset gray;
+  border-spacing: 2px;
+  margin-left: 800px;
+
+}
+#history-box {
+  margin-left: 800px;
+}

@@ -1,0 +1,86 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Calculator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My Calculator</h1>
+
+<!-- nav -->
+<a href="#" onclick="showBasic()" id="basic-link">Basic</a> |
+<a href="#" onclick="showScientific()" id="scientific-link">Scientific</a>
+<hr>
+
+<input type="text" id="display" value="0" readonly size="20">
+<br><br>
+
+<table border="1" cellpadding="8" id="basic">
+<tr>
+  <td><button onclick="clearAll()">C</button></td>
+  <td><button onclick="addToDisplay('(')">(</button></td>
+  <td><button onclick="addToDisplay(')')">)</button></td>
+  <td><button onclick="addToDisplay('/')">/</button></td>
+</tr>
+<tr>
+  <td><button onclick="addToDisplay('7')">7</button></td>
+  <td><button onclick="addToDisplay('8')">8</button></td>
+  <td><button onclick="addToDisplay('9')">9</button></td>
+  <td><button onclick="addToDisplay('*')">*</button></td>
+</tr>
+<tr>
+  <td><button onclick="addToDisplay('4')">4</button></td>
+  <td><button onclick="addToDisplay('5')">5</button></td>
+  <td><button onclick="addToDisplay('6')">6</button></td>
+  <td><button onclick="addToDisplay('-')">-</button></td>
+</tr>
+<tr>
+  <td><button onclick="addToDisplay('1')">1</button></td>
+  <td><button onclick="addToDisplay('2')">2</button></td>
+  <td><button onclick="addToDisplay('3')">3</button></td>
+  <td><button onclick="addToDisplay('+')">+</button></td>
+</tr>
+<tr>
+  <td><button onclick="addToDisplay('0')">0</button></td>
+  <td><button onclick="addToDisplay('.')">.</button></td>
+  <td><button onclick="backspace()">del</button></td>
+  <td><button onclick="equals()">=</button></td>
+</tr>
+</table>
+
+<div id="sci">
+<br>
+<p>Scientific (works on the number on the screen, angles in degrees)</p>
+<table border="1" cellpadding="8" id="scientific">
+<tr>
+  <td><button onclick="doSin()">sin</button></td>
+  <td><button onclick="doCos()">cos</button></td>
+  <td><button onclick="doTan()">tan</button></td>
+  <td><button onclick="doSquare()">x^2</button></td>
+</tr>
+<tr>
+  <td><button onclick="doSqrt()">sqrt</button></td>
+  <td><button onclick="doLog()">log</button></td>
+  <td><button onclick="doLn()">ln</button></td>
+  <td><button onclick="doFact()">x!</button></td>
+</tr>
+<tr>
+  <td><button onclick="addToDisplay('3.14159265')">pi</button></td>
+  <td><button onclick="addToDisplay('2.71828183')">e</button></td>
+  <td><button onclick="doInverse()">1/x</button></td>
+  <td><button onclick="addToDisplay('**')">x^y</button></td>
+</tr>
+</table>
+</div>
+<div id="history-box">
+  <h3>History</h3>
+  <ul id="history"></ul>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
